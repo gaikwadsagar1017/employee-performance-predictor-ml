@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Streamlit
+#.streamlit/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files (optional - keep or remove based on your choice)
+#data/*.csv
+
+# Model files
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
